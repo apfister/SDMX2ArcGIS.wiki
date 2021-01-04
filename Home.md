@@ -1,1 +1,2 @@
-Welcome to the SDMX2ArcGIS wiki!
+# Welcome to the SDMX2ArcGIS Documentation
+
