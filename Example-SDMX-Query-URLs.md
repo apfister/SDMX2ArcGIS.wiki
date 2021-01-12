@@ -13,7 +13,7 @@
 "REF_AREA_CODE" is the UN Code (M49) and _not_ and ISO Code
 
 ## UNICEF
-### Skilled attendant at delivery
+### Skilled attendant at delivery by CDAREAS_CODE (ISO3 code)
 
 `https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/CD2030,CDCOV,1.0/A6...TOTAL?format=sdmx-json`
 
