@@ -19,3 +19,14 @@
 
 `SDMX Join Field` -> `CDAREAS_CODE | (ID)`
 
+## UNEP SDGs 
+### Domestic material consumption per capita, by type of raw material [8.4.2]  by MA49 Reference Area
+
+`https://unepliveservices.unep.org/nsiws/rest/data/SDG/..EN_MAT_DOMCMPC............../?startperiod=2017-01-01&format=sdmx-json`
+
+`SDMX Join Field` -> `REF_AREA_CODE | (ID)`
+
+"REF_AREA_CODE" is the UN Code (M49) and _not_ and ISO Code
+
+
+
