@@ -10,7 +10,7 @@
 
 `SDMX Join Field` -> `REF_AREA_CODE | (ID)`
 
-"REF_AREA_CODE" is the UN Code (M49) and _not_ and ISO Code
+"REF_AREA_CODE" is the UN Code (M49) and _not_ an ISO Code
 
 ## UNICEF
 ### Skilled attendant at delivery by CDAREAS_CODE (ISO3 code)
@@ -26,7 +26,7 @@
 
 `SDMX Join Field` -> `REF_AREA_CODE | (ID)`
 
-"REF_AREA_CODE" is the UN Code (M49) and _not_ and ISO Code
+"REF_AREA_CODE" is the UN Code (M49) and _not_ an ISO Code
 
 
 
