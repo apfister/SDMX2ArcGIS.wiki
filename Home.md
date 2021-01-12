@@ -4,4 +4,4 @@ Here you will find basic documentation on the parameters of the Python Toolbox a
 
 View the [Documentation](https://github.com/apfister/SDMX2ArcGIS/wiki/Documentation).
 
-[View some Example SDMX Queries](https://github.com/apfister/SDMX2ArcGIS/wiki/Example-SDMX-Query-URLs)
+View some [Example SDMX Queries](https://github.com/apfister/SDMX2ArcGIS/wiki/Example-SDMX-Query-URLs)
