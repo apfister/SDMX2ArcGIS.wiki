@@ -10,6 +10,8 @@
 
 `SDMX Join Field` -> `REF_AREA_CODE | (ID)`
 
+"REF_AREA_CODE" is the UN Code (M49) and _not_ and ISO Code
+
 ## UNICEF
 ### Skilled attendant at delivery
 
